@@ -2,3 +2,4 @@
 import Theorems.LambekMoser.A
 import Theorems.LambekMoser.B
 import Theorems.LambekMoser.Equiv
+import Theorems.LambekMoser.Proof
