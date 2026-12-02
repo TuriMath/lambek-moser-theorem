@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+9b2cac1676c1893f836965c36abad9eab2850a9bde57477bd7d6d95c2dcea1a0  Theorems/LambekMoser/A.lean
+3a61abac207ce3d89cce0295ad21e9ff57a5567a08c8ac4087a04c24e59c8990  Theorems/LambekMoser/B.lean
+1825d8fcfab505ca745284e6b2b41d6f72ec93949aa3a372fc722177def9f914  Theorems/LambekMoser/Equiv.lean
