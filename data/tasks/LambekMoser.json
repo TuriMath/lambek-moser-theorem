@@ -1,0 +1,14 @@
+{
+  "slug": "LambekMoser",
+  "issue": "TuriMath/lambek-moser-theorem#1",
+  "tier": 3,
+  "source": "Wikipedia, \"Lambek–Moser theorem\" (From functions to partitions; From partitions to functions); J. Lambek and L. Moser, Amer. Math. Monthly 61 (1954), 454–458",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["Nat.find", "Nat.find_spec", "Nat.find_min", "lt_trichotomy", "Nat.eq_zero_or_pos", "Nat.eq_or_lt_of_le", "Nat.sub_add_cancel", "le_antisymm", "Set.ncard_coe_finset (Equiv only)", "Finset.coe_Icc (Equiv only)"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Proved statement B by elementary arguments and transferred to A via the locked equivalence. Part 1: F and F* never collide (case on f m < n), both strictly increasing, and every k >= 1 is hit via the least m0 with k <= F(m0+1); then either F(m0+1) = k or F*(k - m0) = k. Part 2: one induction on M shows the values <= M are s 1..s a and t 1..t b with a + b = M; non-negativity, monotonicity, unboundedness and f*(n) = t n - n all follow by specialising M to s y or t n. Nothing failed; it built on the first attempt."
+}
